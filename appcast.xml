@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hawza Notes</title>
+    <item>
+      <title>Hawza Notes 1.37.0</title>
+      <pubDate>Mon, 21 Dec 2026 21:37:09 -0500</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.37.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[### Added
+- **A notification when a class starts.** On the Mac and the iPad, with the app closed too: "Class is on:
+  Fiqh". Click it and the note you last worked in in that notebook opens, or a new one if it's empty; press its
+  Record button and it records into that note. It never records by itself, and nothing shows while
+  something's recording. The first time there's a class to tell you of, you're asked to allow notifications.
+  "Remind me to record during class", in Settings ▸ Recording, turns it off, together with the strip at the
+  bottom of the notebook's notes, which stays as it was. (D451)
+- **Your own time zone, for the whole app.** Settings ▸ General ▸ Time zone is the same as your Mac's or iPad's
+  unless you choose another, by typing a place like Tehran. Class times, the agenda, what day "today" is and
+  every date and time in the app are then in it, and class notifications come at the right moment. Class times
+  keep the hours you typed. It's set on each device. (D450)
+- **Credits, in Settings.** Whose work the app uses: where each photo in the ʿUlamāʾ stickers came from, the
+  Qur'an text, translations and recitations, the word lists, the fonts and the software, each with its licence and
+  a link. Where a photo came with no licence, it says so. Click a font's or a program's
+  licence to read the whole of it. The AI window and the connector (`read_credits`) can read them too. (D454, D455)
+- The AI window and the connector for Claude can read and change both: the time zone (`time_zone`) and the class
+  reminders (`class_reminders`). The dates they give are in the time zone the app goes by. (D450, D451)
+
+### Changed
+- The product key screen, and Product Key in Settings, say in fewer words what's checked and what you can do
+  without a key. What's sent hasn't changed. (D449)
+- On the Mac, Check for Updates… and the daily check look for new versions at one public address,
+  macos.updates.hawzanotes.miqdaad.com, for everyone, with nothing to paste. A new version is downloaded while you
+  go on working, and only one that's whole and signed goes in. Settings ▸ General says where they come from, and the
+  AI window and the connector can say it too. (item 133, D452, D453, D456)
+- A new version that needs a newer macOS than yours isn't offered. (item 133, D452)
+- On the Mac, the app is signed as "Hawza Notes", with nobody's name or email address in it. The first time you
+  open this version, macOS asks once for each sign-in it keeps (Google Drive, and each AI key): type your Mac's
+  password and press Always Allow. It also asks once more for the microphone. Later updates hand your sign-ins to
+  the new version by themselves. (D457)
+- Two ʿUlamāʾ stickers have new photos: Mirza Jawad Tabrizi's, because the old one may have shown another scholar,
+  Mirza Jawad Maleki Tabrizi, and al-Sistani's. Notes that have them show the new photos. (D454)
+
+### Removed
+- The box for a GitHub key in Settings. It never showed in any version. (item 108, D452)
+
+### Fixed
+- On the Mac, a recording that came from the phone while there was no product key, or while it was switched
+  off, is transcribed as soon as there's a key that works. It used to be left without a transcript until you
+  pressed Transcribe. One that came in on 1.36.0 before the key was typed still needs that. (D274, D449)]]></description>
+      <enclosure url="https://github.com/Miq313/HawzaNotes-macOS-releases/releases/download/v1.37.0/Hawza-Notes-1.37.0.zip" length="39935058" type="application/octet-stream" sparkle:edSignature="zbHydrzU9PCPH4dp0Uqz+/AFGe2xx2M8YJBV86hDPOUvDoqdee7d29ZGh6YrI52lwbACEt3aXuUgaWpXnOEGAg=="/>
+    </item>
+  </channel>
+</rss>
