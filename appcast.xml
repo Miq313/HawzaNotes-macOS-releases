@@ -3,6 +3,30 @@
   <channel>
     <title>Hawza Notes</title>
     <item>
+      <title>Hawza Notes 1.38.0</title>
+      <pubDate>Wed, 23 Dec 2026 17:25:14 -0500</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.38.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[### Changed
+- **Hawza Notes has a new name inside: com.muhaajireen.hawzanotes.** Your notes, Google Drive sync, exports and the
+  phone app aren't affected. On the Mac, new versions now come from macos.updates.hawzanotes.muhaajireen.com, and
+  1.37.0 finds no more updates: download this version from the website and put it in Applications in place of the
+  old one. Before you do, turn off "Remind me to record during class" in 1.37.0 (Settings ▸ Recording), as this
+  version can't take back the class notifications 1.37.0 has waiting, and turn it on again afterwards. (D458)
+- The first time you open it on the Mac, your settings come across by themselves. macOS asks once for each sign-in
+  it keeps (Google Drive, and each AI key): type your Mac's password and press Always Allow. It also asks again for
+  the microphone, the camera and notifications. 1.37.0 is left as it was. (D458)
+- On the iPad, this version is a second app beside the old one. Sign in to Google Drive in it and let your notes
+  come down, then delete the old one. AI keys are typed again. (D458)
+
+### Fixed
+- The first class after you allow notifications now gets its notification too. The ones given before you said
+  yes were dropped by the system, so that class went without one. They're given again as soon as you allow them,
+  when asked or later in the system's settings.]]></description>
+      <enclosure url="https://github.com/Miq313/HawzaNotes-macOS-releases/releases/download/v1.38.0/Hawza-Notes-1.38.0.zip" length="39938884" type="application/octet-stream" sparkle:edSignature="M11tJR4Ttpee8d67LwPolBeKlco1gz7pAuz1LGTXNbF0ctrhtRlkmWkUUw0r/H8sDLsCeNkf1CRti60Q+iAbDQ=="/>
+    </item>
+    <item>
       <title>Hawza Notes 1.37.0</title>
       <pubDate>Mon, 21 Dec 2026 21:37:09 -0500</pubDate>
       <sparkle:version>47</sparkle:version>
