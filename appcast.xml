@@ -3,6 +3,28 @@
   <channel>
     <title>Hawza Notes</title>
     <item>
+      <title>Hawza Notes 1.40.0</title>
+      <pubDate>Sun, 27 Dec 2026 11:03:20 -0500</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>1.40.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[### Changed
+- **Notebook files open anywhere.** A notebook saved with Export Notebook… is now an ordinary zip file, so Hawza
+  Notes on Windows can open it, and so can any zip tool. Its name still ends in .hawzanotebook, and Import
+  Notebook… opens it as before. (D461)
+- **Update every Mac, iPad and iPhone before sharing notebook files.** Hawza Notes 1.39.0 and older can't open the
+  new kind: they say it's damaged or isn't a Hawza notebook. (D461)
+- Notebook files saved by earlier versions still open, just as before. (D461)
+- A notebook too large for the drive you save it to now says so plainly. A drive formatted as MS-DOS (FAT32)
+  holds files under 4 GB: save it to another drive, or one formatted as APFS or ExFAT. No half-written file is left
+  behind. (D461)
+- If a note in a notebook is still only in iCloud, Export Notebook… says which one: open it to download it, then
+  export again. Nothing is left out without a word. (D461)
+- Importing a notebook that won't fit in the free space on your device now says so, and leaves nothing behind.
+  (D461)]]></description>
+      <enclosure url="https://github.com/Miq313/HawzaNotes-macOS-releases/releases/download/v1.40.0/Hawza-Notes-1.40.0.zip" length="40158109" type="application/octet-stream" sparkle:edSignature="emYJEHI1lonXliYHTvLLYouhiIWUbWiDL2aFfFjdy5RPKhDa4bgrQj0Z739vufuzPNBJzOaNF+WHLCiyDOTRDQ=="/>
+    </item>
+    <item>
       <title>Hawza Notes 1.39.0</title>
       <pubDate>Sun, 27 Dec 2026 09:00:44 -0500</pubDate>
       <sparkle:version>49</sparkle:version>
