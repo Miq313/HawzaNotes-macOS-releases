@@ -3,6 +3,37 @@
   <channel>
     <title>Hawza Notes</title>
     <item>
+      <title>Hawza Notes 1.39.0</title>
+      <pubDate>Sun, 27 Dec 2026 09:00:44 -0500</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.39.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[### Added
+- **The Mac download is a disk image now.** Open "Hawza Notes 1.39.0.dmg" and drag Hawza Notes onto the
+  Applications folder beside it, as with most Mac apps. The website's link always gives the newest one. (D460)
+- **Hawza Notes offers to move itself to Applications.** Opened from Downloads, or straight from its disk image, it
+  asks once whether to move there, where it can update itself and Claude can find it. Press Move to Applications and
+  it opens again from there; a copy already in Applications goes to the Bin, and the disk image is ejected. "Don't
+  ask again" stops the question, and Settings ▸ General ▸ Updates turns it back on. The AI window and Claude can say
+  where the app is, and turn the question on or off; only you can say yes to the move. (D460)
+- The first time you open it, macOS still says it can't check Hawza Notes for malware. Press Done, then in System
+  Settings ▸ Privacy & Security press Open Anyway, and confirm with your password or Touch ID. (D460)
+
+### Changed
+- **New names work on Windows too.** From now on, when you name a note, notebook or folder, the name its file
+  gets on your Mac, iPad and Google Drive is one a Windows computer can keep as well: `\ / : * ? " < > |` become
+  "-", a dot or space at the end goes, and a name Windows keeps for itself, like CON or COM1, gets a "-" after it.
+  The note's title stays exactly as you typed it: "What? Why" is still "What? Why" in the app, in a file called
+  "What- Why". A notebook or folder shows its name as it's saved. The same goes for notes made by the AI window
+  and by Claude through the connector, copies, and notes and notebooks you bring in. (D459)
+- **Names you already have stay as they are.** Nothing in your library is renamed. If Hawza Notes on a Windows
+  computer meets a name it can't keep, it renames it on Drive (to "What- Why", say) and your Mac and iPad follow;
+  the note keeps its title. Undo after a rename gives back the old name just as it was. (D459)
+- Two names that differ only in capitals, or in how an accent is written, count as the same name on the iPad
+  too, as they already did on the Mac: "why?" beside "Why-" is saved as "why- 2". (D459)]]></description>
+      <enclosure url="https://github.com/Miq313/HawzaNotes-macOS-releases/releases/download/v1.39.0/Hawza-Notes-1.39.0.zip" length="40033929" type="application/octet-stream" sparkle:edSignature="Oad/yUYziT+0tM7Nxug+U4w+QGLCKHoYk1uZirax15r0zs5HW7jABH0967RVr9I0T52msM8TQtaZXYm+r6BwBw=="/>
+    </item>
+    <item>
       <title>Hawza Notes 1.38.0</title>
       <pubDate>Wed, 23 Dec 2026 17:25:14 -0500</pubDate>
       <sparkle:version>48</sparkle:version>
