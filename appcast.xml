@@ -3,6 +3,28 @@
   <channel>
     <title>Hawza Notes</title>
     <item>
+      <title>Hawza Notes 1.41.0</title>
+      <pubDate>Mon, 28 Dec 2026 04:51:46 -0500</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.41.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[### Added
+- **Bring audio files into a note.** Import Audio File…, beside Record in the bar under a note, brings in an MP3,
+  M4A, AAC, WAV, AIFF, CAF, FLAC, Ogg Opus (such as a WhatsApp voice note) or AMR file, or the sound of a video, as
+  one of the note's recordings: it plays, takes stars, moves and exports like one you recorded. It's in the recordings list too, and on the Mac in Insert. You can
+  also drop the files on the note. Several go in one after another, with a percentage and Cancel, and nothing is
+  added until they're all ready. (D462)
+- **At the time it was recorded.** Each goes in at the time the file says it was recorded, which Voice Memos,
+  phones and cameras write, so what you wrote in that class plays from it. A file that doesn't say goes in as ending
+  when it was last changed, or else as ending now. One that would overlap a recording already in the note starts a
+  second after it. (D462)
+- If "Transcribe when stopped" is on, each is transcribed as a recording is when you press Stop. Undo takes out
+  everything one import added, and Redo puts it back. (D462)
+- The AI window can import an audio file too: attach it to the chat, or give its full path. So can Claude through
+  the connector, with its new import_audio tool. The sound itself is never sent to the AI. (D462)]]></description>
+      <enclosure url="https://github.com/Miq313/HawzaNotes-macOS-releases/releases/download/v1.41.0/Hawza-Notes-1.41.0.zip" length="40475615" type="application/octet-stream" sparkle:edSignature="2b9gtNfsezxZPQI5esMOVj1oy/sRCShKeF5IM3GTVNruukNKOqciSLQ7L4PpMxDmkOa7Sse0B+HVfxIIwidEAg=="/>
+    </item>
+    <item>
       <title>Hawza Notes 1.40.0</title>
       <pubDate>Sun, 27 Dec 2026 11:03:20 -0500</pubDate>
       <sparkle:version>50</sparkle:version>
